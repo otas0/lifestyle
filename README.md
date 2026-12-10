@@ -1,4 +1,4 @@
-# Experimental lifestyle quiz
+# Experimental Project About Lifestyle
 
 Web app: answer a short questionnaire and get diet, training, and recovery recommendations.
 
