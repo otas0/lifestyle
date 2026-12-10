@@ -1,0 +1,1170 @@
+{
+  "en": {
+    "eat": {
+      "vegan": [
+        "Breakfast: oats + soy milk + fruit",
+        "Lunch: grain bowl + tofu",
+        "Dinner: lentil stew + greens"
+      ],
+      "ovo": [
+        "Breakfast: soy milk + bread + peanut butter",
+        "Lunch: grain bowl + tofu",
+        "Dinner: whole-wheat pasta + vegetables"
+      ],
+      "highprotein": [
+        "Breakfast: eggs + toast + yogurt",
+        "Lunch: fish bowl + greens",
+        "Dinner: chicken salad + sweet potato"
+      ],
+      "lowcarb": [
+        "Breakfast: oats + egg + berries",
+        "Lunch: smaller grains + veggie stew",
+        "Dinner: tofu soup + greens"
+      ],
+      "light": [
+        "Breakfast: porridge + egg",
+        "Lunch: steamed fish + vegetables",
+        "Dinner: light noodle soup"
+      ],
+      "balanced": [
+        "Breakfast: toast + eggs",
+        "Lunch: rice + egg + greens",
+        "Dinner: grains + shrimp + vegetables"
+      ],
+      "snack": "Prep one high-protein snack for busy days",
+      "headlineProtein": "Protein at every meal",
+      "headlineSugar": "Cut liquid sugar first",
+      "headlinePlant": "Pair plant proteins daily",
+      "headlineLight": "Cook lighter, eat dinner earlier",
+      "headlineVeg": "Half plate vegetables",
+      "headlineBudget": "budget",
+      "headlineSimple": "keep it simple"
+    },
+    "move": {
+      "easyWalk": "Easy walk 20–25 min",
+      "mobilityCore": "Light mobility + core",
+      "optionalStroll": "Optional easy stroll",
+      "commute": "Commute walk counts (no extra session)",
+      "extraWalk": "Add one extra 15-min walk",
+      "sessions": "{n} sessions this week",
+      "easierHeadline": "2–3 easier sessions",
+      "harderHeadline": "Push volume a notch",
+      "hotelHeadline": "Hotel / bodyweight week",
+      "deloadHeadline": "Easy movement only",
+      "deload1": "Walk 20–30 min, most days",
+      "deload2": "Mobility 10 min"
+    },
+    "recover": {
+      "poorHeadline": "Fix your sleep window first",
+      "goodHeadline": "Protect the sleep you already have",
+      "oneHabit": "One recovery habit only",
+      "prioritize": "Prioritize sleep",
+      "maintain": "Maintain, don’t optimize",
+      "wake": "Same wake time every day",
+      "screens": "Screens off in the last hour",
+      "caffeine": "Keep caffeine to morning only",
+      "earlier": "Sleep 15–30 min earlier on training days",
+      "water": "Drink water around workouts",
+      "reassess": "Reassess after 2 weeks",
+      "restHr": "Add one full rest day if HR stays high",
+      "protectTz": "Protect sleep window ({tz})",
+      "windDown": "10-minute wind-down stretch before bed",
+      "restAfternoon": "One full rest afternoon"
+    }
+  },
+  "zh": {
+    "eat": {
+      "vegan": [
+        "早餐：燕麦 + 豆奶 + 水果",
+        "午餐：谷物碗 + 豆腐",
+        "晚餐：扁豆炖菜 + 绿叶菜"
+      ],
+      "ovo": [
+        "早餐：豆奶 + 面包 + 花生酱",
+        "午餐：谷物碗 + 豆腐",
+        "晚餐：全麦意面 + 蔬菜"
+      ],
+      "highprotein": [
+        "早餐：鸡蛋 + 吐司 + 酸奶",
+        "午餐：鱼饭碗 + 绿叶菜",
+        "晚餐：鸡胸沙拉 + 红薯"
+      ],
+      "lowcarb": [
+        "早餐：燕麦 + 蛋 + 浆果",
+        "午餐：少量谷物 + 蔬菜炖",
+        "晚餐：豆腐汤 + 绿叶菜"
+      ],
+      "light": [
+        "早餐：粥 + 蛋",
+        "午餐：清蒸鱼 + 蔬菜",
+        "晚餐：清淡汤面"
+      ],
+      "balanced": [
+        "早餐：吐司 + 蛋",
+        "午餐：米饭 + 蛋 + 绿叶菜",
+        "晚餐：谷物 + 虾 + 蔬菜"
+      ],
+      "snack": "准备一份高蛋白加餐应对忙碌日",
+      "headlineProtein": "每餐都有蛋白",
+      "headlineSugar": "先减含糖饮料",
+      "headlinePlant": "每天搭配植物蛋白",
+      "headlineLight": "清淡烹饪，晚餐提早",
+      "headlineVeg": "一半餐盘蔬菜",
+      "headlineBudget": "省钱",
+      "headlineSimple": "保持简单"
+    },
+    "move": {
+      "easyWalk": "轻松步行 20–25 分钟",
+      "mobilityCore": "轻度活动度 + 核心",
+      "optionalStroll": "可选轻松散步",
+      "commute": "通勤步行计入（无需额外训练）",
+      "extraWalk": "再加一次 15 分钟步行",
+      "sessions": "本周 {n} 次训练",
+      "easierHeadline": "2–3 次轻松训练",
+      "harderHeadline": "量稍加大一档",
+      "hotelHeadline": "酒店 / 徒手周",
+      "deloadHeadline": "仅轻松活动",
+      "deload1": "多数日子步行 20–30 分钟",
+      "deload2": "活动度 10 分钟"
+    },
+    "recover": {
+      "poorHeadline": "先固定睡眠窗口",
+      "goodHeadline": "保护你已有的睡眠",
+      "oneHabit": "只做一个恢复习惯",
+      "prioritize": "优先睡眠",
+      "maintain": "维持，不必优化",
+      "wake": "每天同一时间起床",
+      "screens": "睡前一小时不看屏幕",
+      "caffeine": "咖啡因只放在上午",
+      "earlier": "训练日提前 15–30 分钟睡",
+      "water": "训练前后补充水分",
+      "reassess": "两周后再评估",
+      "restHr": "若心率持续偏高，增加完整休息日",
+      "protectTz": "保护睡眠窗口（{tz}）",
+      "windDown": "睡前 10 分钟拉伸放松",
+      "restAfternoon": "安排一个完整休息下午"
+    }
+  },
+  "zh-TW": {
+    "eat": {
+      "vegan": [
+        "早餐：燕麥 + 豆奶 + 水果",
+        "午餐：穀物碗 + 豆腐",
+        "晚餐：扁豆燉菜 + 綠葉菜"
+      ],
+      "ovo": [
+        "早餐：豆奶 + 麵包 + 花生醬",
+        "午餐：穀物碗 + 豆腐",
+        "晚餐：全麥義大利麵 + 蔬菜"
+      ],
+      "highprotein": [
+        "早餐：雞蛋 + 吐司 + 優格",
+        "午餐：魚飯碗 + 綠葉菜",
+        "晚餐：雞胸沙拉 + 地瓜"
+      ],
+      "lowcarb": [
+        "早餐：燕麥 + 蛋 + 莓果",
+        "午餐：少量穀物 + 蔬菜燉",
+        "晚餐：豆腐湯 + 綠葉菜"
+      ],
+      "light": [
+        "早餐：粥 + 蛋",
+        "午餐：清蒸魚 + 蔬菜",
+        "晚餐：清淡湯麵"
+      ],
+      "balanced": [
+        "早餐：吐司 + 蛋",
+        "午餐：米飯 + 蛋 + 綠葉菜",
+        "晚餐：穀物 + 蝦 + 蔬菜"
+      ],
+      "snack": "準備一份高蛋白加餐應對忙碌日",
+      "headlineProtein": "每餐都有蛋白",
+      "headlineSugar": "先減含糖飲料",
+      "headlinePlant": "每天搭配植物蛋白",
+      "headlineLight": "清淡烹飪，晚餐提早",
+      "headlineVeg": "一半餐盤蔬菜",
+      "headlineBudget": "省錢",
+      "headlineSimple": "保持簡單"
+    },
+    "move": {
+      "easyWalk": "輕鬆步行 20–25 分鐘",
+      "mobilityCore": "輕度活動度 + 核心",
+      "optionalStroll": "可選輕鬆散步",
+      "commute": "通勤步行計入（無需額外訓練）",
+      "extraWalk": "再加一次 15 分鐘步行",
+      "sessions": "本週 {n} 次訓練",
+      "easierHeadline": "2–3 次輕鬆訓練",
+      "harderHeadline": "量稍加大一檔",
+      "hotelHeadline": "飯店 / 徒手週",
+      "deloadHeadline": "僅輕鬆活動",
+      "deload1": "多數日子步行 20–30 分鐘",
+      "deload2": "活動度 10 分鐘"
+    },
+    "recover": {
+      "poorHeadline": "先固定睡眠窗口",
+      "goodHeadline": "保護你已有的睡眠",
+      "oneHabit": "只做一個恢復習慣",
+      "prioritize": "優先睡眠",
+      "maintain": "維持，不必優化",
+      "wake": "每天同一時間起床",
+      "screens": "睡前一小時不看螢幕",
+      "caffeine": "咖啡因只放在上午",
+      "earlier": "訓練日提前 15–30 分鐘睡",
+      "water": "訓練前後補充水分",
+      "reassess": "兩週後再評估",
+      "restHr": "若心率持續偏高，增加完整休息日",
+      "protectTz": "保護睡眠窗口（{tz}）",
+      "windDown": "睡前 10 分鐘拉伸放鬆",
+      "restAfternoon": "安排一個完整休息下午"
+    }
+  },
+  "ja": {
+    "eat": {
+      "vegan": [
+        "朝食：オートミール＋豆乳＋フルーツ",
+        "昼食：穀物ボウル＋豆腐",
+        "夕食：レンズ豆シチュー＋野菜"
+      ],
+      "ovo": [
+        "朝食：豆乳＋パン＋ピーナッツバター",
+        "昼食：穀物ボウル＋豆腐",
+        "夕食：全粒パスタ＋野菜"
+      ],
+      "highprotein": [
+        "朝食：卵＋トースト＋ヨーグルト",
+        "昼食：魚ボウル＋野菜",
+        "夕食：チキンサラダ＋さつまいも"
+      ],
+      "lowcarb": [
+        "朝食：オートミール＋卵＋ベリー",
+        "昼食：少なめの穀物＋野菜煮込み",
+        "夕食：豆腐スープ＋野菜"
+      ],
+      "light": [
+        "朝食：おかゆ＋卵",
+        "昼食：蒸し魚＋野菜",
+        "夕食：あっさり麺スープ"
+      ],
+      "balanced": [
+        "朝食：トースト＋卵",
+        "昼食：ごはん＋卵＋野菜",
+        "夕食：穀物＋エビ＋野菜"
+      ],
+      "snack": "忙しい日用の高タンパクおやつを準備",
+      "headlineProtein": "毎食たんぱく質を",
+      "headlineSugar": "まず液体の糖を減らす",
+      "headlinePlant": "毎日植物性タンパクを組み合わせる",
+      "headlineLight": "薄味で、夕食は早めに",
+      "headlineVeg": "お皿の半分は野菜",
+      "headlineBudget": "節約",
+      "headlineSimple": "シンプルに"
+    },
+    "move": {
+      "easyWalk": "楽な散歩 20–25分",
+      "mobilityCore": "軽いモビリティ＋体幹",
+      "optionalStroll": "任意の軽い散歩",
+      "commute": "通勤ウォークをカウント（追加セッション不要）",
+      "extraWalk": "15分の散歩を1回追加",
+      "sessions": "今週 {n} 回",
+      "easierHeadline": "やさしいセッション 2–3回",
+      "harderHeadline": "ボリュームを一段上げる",
+      "hotelHeadline": "ホテル／自重の週",
+      "deloadHeadline": "楽な動きだけ",
+      "deload1": "ほぼ毎日 20–30分歩く",
+      "deload2": "モビリティ 10分"
+    },
+    "recover": {
+      "poorHeadline": "まず睡眠ウィンドウを整える",
+      "goodHeadline": "今ある睡眠を守る",
+      "oneHabit": "回復習慣はひとつだけ",
+      "prioritize": "睡眠を優先",
+      "maintain": "維持する、最適化しない",
+      "wake": "毎日同じ起床時間",
+      "screens": "就寝1時間前は画面オフ",
+      "caffeine": "カフェインは午前のみ",
+      "earlier": "トレーニング日は15–30分早く寝る",
+      "water": "トレーニング前後に水分",
+      "reassess": "2週間後に見直す",
+      "restHr": "心拍が高いままなら完全休養日を追加",
+      "protectTz": "睡眠ウィンドウを守る（{tz}）",
+      "windDown": "就寝前に10分ストレッチ",
+      "restAfternoon": "午後まるごと休息を1回"
+    }
+  },
+  "ko": {
+    "eat": {
+      "vegan": [
+        "아침: 오트 + 두유 + 과일",
+        "점심: 곡물 보울 + 두부",
+        "저녁: 렌틸 스튜 + 채소"
+      ],
+      "ovo": [
+        "아침: 두유 + 빵 + 땅콩버터",
+        "점심: 곡물 보울 + 두부",
+        "저녁: 통밀 파스타 + 채소"
+      ],
+      "highprotein": [
+        "아침: 달걀 + 토스트 + 요거트",
+        "점심: 생선 보울 + 채소",
+        "저녁: 닭가슴살 샐러드 + 고구마"
+      ],
+      "lowcarb": [
+        "아침: 오트 + 달걀 + 베리",
+        "점심: 곡물 줄이기 + 채소 스튜",
+        "저녁: 두부국 + 채소"
+      ],
+      "light": [
+        "아침: 죽 + 달걀",
+        "점심: 찐 생선 + 채소",
+        "저녁: 담백한 국수"
+      ],
+      "balanced": [
+        "아침: 토스트 + 달걀",
+        "점심: 밥 + 달걀 + 채소",
+        "저녁: 곡물 + 새우 + 채소"
+      ],
+      "snack": "바쁜 날을 위한 고단백 간식 준비",
+      "headlineProtein": "매 끼니 단백질",
+      "headlineSugar": "먼저 액체 당분 줄이기",
+      "headlinePlant": "매일 식물성 단백질 조합",
+      "headlineLight": "담백하게, 저녁은 일찍",
+      "headlineVeg": "접시의 절반은 채소",
+      "headlineBudget": "절약",
+      "headlineSimple": "단순하게"
+    },
+    "move": {
+      "easyWalk": "쉬운 걷기 20–25분",
+      "mobilityCore": "가벼운 가동성 + 코어",
+      "optionalStroll": "선택적 가벼운 산책",
+      "commute": "출퇴근 걷기 포함 (추가 세션 없음)",
+      "extraWalk": "15분 걷기 한 번 더",
+      "sessions": "이번 주 {n}회",
+      "easierHeadline": "쉬운 세션 2–3회",
+      "harderHeadline": "볼륨을 한 단계 올리기",
+      "hotelHeadline": "호텔 / 맨몸 주",
+      "deloadHeadline": "쉬운 움직임만",
+      "deload1": "대부분 날 20–30분 걷기",
+      "deload2": "가동성 10분"
+    },
+    "recover": {
+      "poorHeadline": "먼저 수면 창을 고치세요",
+      "goodHeadline": "이미 있는 수면을 지키세요",
+      "oneHabit": "회복 습관은 하나만",
+      "prioritize": "수면 우선",
+      "maintain": "유지하고, 최적화하지 마세요",
+      "wake": "매일 같은 기상 시간",
+      "screens": "자기 전 1시간 화면 끄기",
+      "caffeine": "카페인은 오전에만",
+      "earlier": "훈련일에는 15–30분 일찍 자기",
+      "water": "운동 전후 수분 섭취",
+      "reassess": "2주 후 재평가",
+      "restHr": "심박이 계속 높으면 완전 휴식일 추가",
+      "protectTz": "수면 창 보호 ({tz})",
+      "windDown": "자기 전 10분 스트레칭",
+      "restAfternoon": "완전한 휴식 오후 하루"
+    }
+  },
+  "es": {
+    "eat": {
+      "vegan": [
+        "Desayuno: avena + leche de soja + fruta",
+        "Almuerzo: bowl de granos + tofu",
+        "Cena: guiso de lentejas + verdes"
+      ],
+      "ovo": [
+        "Desayuno: leche de soja + pan + mantequilla de maní",
+        "Almuerzo: bowl de granos + tofu",
+        "Cena: pasta integral + verduras"
+      ],
+      "highprotein": [
+        "Desayuno: huevos + tostada + yogur",
+        "Almuerzo: bowl de pescado + verdes",
+        "Cena: ensalada de pollo + boniato"
+      ],
+      "lowcarb": [
+        "Desayuno: avena + huevo + bayas",
+        "Almuerzo: menos granos + guiso de verduras",
+        "Cena: sopa de tofu + verdes"
+      ],
+      "light": [
+        "Desayuno: gachas + huevo",
+        "Almuerzo: pescado al vapor + verduras",
+        "Cena: sopa de fideos ligera"
+      ],
+      "balanced": [
+        "Desayuno: tostada + huevos",
+        "Almuerzo: arroz + huevo + verdes",
+        "Cena: granos + camarones + verduras"
+      ],
+      "snack": "Prepara un snack alto en proteína para días ocupados",
+      "headlineProtein": "Proteína en cada comida",
+      "headlineSugar": "Recorta primero el azúcar líquido",
+      "headlinePlant": "Combina proteínas vegetales a diario",
+      "headlineLight": "Cocina más ligero, cena antes",
+      "headlineVeg": "Media placa de verduras",
+      "headlineBudget": "presupuesto",
+      "headlineSimple": "manténlo simple"
+    },
+    "move": {
+      "easyWalk": "Caminata fácil 20–25 min",
+      "mobilityCore": "Movilidad ligera + core",
+      "optionalStroll": "Paseo fácil opcional",
+      "commute": "La caminata al trabajo cuenta (sin sesión extra)",
+      "extraWalk": "Añade una caminata extra de 15 min",
+      "sessions": "{n} sesiones esta semana",
+      "easierHeadline": "2–3 sesiones más fáciles",
+      "harderHeadline": "Sube el volumen un poco",
+      "hotelHeadline": "Semana hotel / peso corporal",
+      "deloadHeadline": "Solo movimiento fácil",
+      "deload1": "Camina 20–30 min la mayoría de días",
+      "deload2": "Movilidad 10 min"
+    },
+    "recover": {
+      "poorHeadline": "Arregla primero tu ventana de sueño",
+      "goodHeadline": "Protege el sueño que ya tienes",
+      "oneHabit": "Solo un hábito de recuperación",
+      "prioritize": "Prioriza el sueño",
+      "maintain": "Mantén, no optimices",
+      "wake": "Misma hora de despertar cada día",
+      "screens": "Pantallas apagadas en la última hora",
+      "caffeine": "Cafeína solo por la mañana",
+      "earlier": "Duerme 15–30 min antes en días de entrenamiento",
+      "water": "Bebe agua alrededor de los entrenos",
+      "reassess": "Reevalúa tras 2 semanas",
+      "restHr": "Si la FC sigue alta, añade un día de descanso completo",
+      "protectTz": "Protege la ventana de sueño ({tz})",
+      "windDown": "Estiramiento de 10 min antes de dormir",
+      "restAfternoon": "Una tarde completa de descanso"
+    }
+  },
+  "pt": {
+    "eat": {
+      "vegan": [
+        "Pequeno-almoço: aveia + leite de soja + fruta",
+        "Almoço: bowl de grãos + tofu",
+        "Jantar: ensopado de lentilhas + verdes"
+      ],
+      "ovo": [
+        "Pequeno-almoço: leite de soja + pão + manteiga de amendoim",
+        "Almoço: bowl de grãos + tofu",
+        "Jantar: massa integral + vegetais"
+      ],
+      "highprotein": [
+        "Pequeno-almoço: ovos + torrada + iogurte",
+        "Almoço: bowl de peixe + verdes",
+        "Jantar: salada de frango + batata-doce"
+      ],
+      "lowcarb": [
+        "Pequeno-almoço: aveia + ovo + bagas",
+        "Almoço: menos grãos + ensopado de vegetais",
+        "Jantar: sopa de tofu + verdes"
+      ],
+      "light": [
+        "Pequeno-almoço: papa + ovo",
+        "Almoço: peixe cozido + vegetais",
+        "Jantar: sopa de massa leve"
+      ],
+      "balanced": [
+        "Pequeno-almoço: torrada + ovos",
+        "Almoço: arroz + ovo + verdes",
+        "Jantar: grãos + camarão + vegetais"
+      ],
+      "snack": "Prepare um snack rico em proteína para dias ocupados",
+      "headlineProtein": "Proteína em cada refeição",
+      "headlineSugar": "Corte primeiro o açúcar líquido",
+      "headlinePlant": "Combine proteínas vegetais diariamente",
+      "headlineLight": "Cozinhe mais leve, jante mais cedo",
+      "headlineVeg": "Meio prato de vegetais",
+      "headlineBudget": "orçamento",
+      "headlineSimple": "mantenha simples"
+    },
+    "move": {
+      "easyWalk": "Caminata fácil 20–25 min",
+      "mobilityCore": "Movilidad ligera + core",
+      "optionalStroll": "Paseo fácil opcional",
+      "commute": "La caminata al trabajo cuenta (sin sesión extra)",
+      "extraWalk": "Añade una caminata extra de 15 min",
+      "sessions": "{n} sesiones esta semana",
+      "easierHeadline": "2–3 sesiones más fáciles",
+      "harderHeadline": "Sube el volumen un poco",
+      "hotelHeadline": "Semana hotel / peso corporal",
+      "deloadHeadline": "Solo movimiento fácil",
+      "deload1": "Camina 20–30 min la mayoría de días",
+      "deload2": "Movilidad 10 min"
+    },
+    "recover": {
+      "poorHeadline": "Arregla primero tu ventana de sueño",
+      "goodHeadline": "Protege el sueño que ya tienes",
+      "oneHabit": "Solo un hábito de recuperación",
+      "prioritize": "Prioriza el sueño",
+      "maintain": "Mantén, no optimices",
+      "wake": "Misma hora de despertar cada día",
+      "screens": "Pantallas apagadas en la última hora",
+      "caffeine": "Cafeína solo por la mañana",
+      "earlier": "Duerme 15–30 min antes en días de entrenamiento",
+      "water": "Bebe agua alrededor de los entrenos",
+      "reassess": "Reevalúa tras 2 semanas",
+      "restHr": "Si la FC sigue alta, añade un día de descanso completo",
+      "protectTz": "Protege la ventana de sueño ({tz})",
+      "windDown": "Estiramiento de 10 min antes de dormir",
+      "restAfternoon": "Una tarde completa de descanso"
+    }
+  },
+  "fr": {
+    "eat": {
+      "vegan": [
+        "Petit-déj : flocons + lait de soja + fruit",
+        "Déjeuner : bowl de céréales + tofu",
+        "Dîner : ragoût de lentilles + verts"
+      ],
+      "ovo": [
+        "Petit-déj : lait de soja + pain + beurre de cacahuète",
+        "Déjeuner : bowl de céréales + tofu",
+        "Dîner : pâtes complètes + légumes"
+      ],
+      "highprotein": [
+        "Petit-déj : œufs + toast + yaourt",
+        "Déjeuner : bowl de poisson + verts",
+        "Dîner : salade de poulet + patate douce"
+      ],
+      "lowcarb": [
+        "Petit-déj : flocons + œuf + baies",
+        "Déjeuner : moins de céréales + ragoût de légumes",
+        "Dîner : soupe de tofu + verts"
+      ],
+      "light": [
+        "Petit-déj : porridge + œuf",
+        "Déjeuner : poisson vapeur + légumes",
+        "Dîner : soupe de nouilles légère"
+      ],
+      "balanced": [
+        "Petit-déj : toast + œufs",
+        "Déjeuner : riz + œuf + verts",
+        "Dîner : céréales + crevettes + légumes"
+      ],
+      "snack": "Préparez un snack riche en protéines pour les jours chargés",
+      "headlineProtein": "Protéines à chaque repas",
+      "headlineSugar": "Coupez d'abord le sucre liquide",
+      "headlinePlant": "Associez les protéines végétales chaque jour",
+      "headlineLight": "Cuisinez plus léger, dînez plus tôt",
+      "headlineVeg": "Moitié d'assiette de légumes",
+      "headlineBudget": "budget",
+      "headlineSimple": "restez simple"
+    },
+    "move": {
+      "easyWalk": "Caminata fácil 20–25 min",
+      "mobilityCore": "Movilidad ligera + core",
+      "optionalStroll": "Paseo fácil opcional",
+      "commute": "La caminata al trabajo cuenta (sin sesión extra)",
+      "extraWalk": "Añade una caminata extra de 15 min",
+      "sessions": "{n} sesiones esta semana",
+      "easierHeadline": "2–3 sesiones más fáciles",
+      "harderHeadline": "Sube el volumen un poco",
+      "hotelHeadline": "Semana hotel / peso corporal",
+      "deloadHeadline": "Solo movimiento fácil",
+      "deload1": "Camina 20–30 min la mayoría de días",
+      "deload2": "Movilidad 10 min"
+    },
+    "recover": {
+      "poorHeadline": "Arregla primero tu ventana de sueño",
+      "goodHeadline": "Protege el sueño que ya tienes",
+      "oneHabit": "Solo un hábito de recuperación",
+      "prioritize": "Prioriza el sueño",
+      "maintain": "Mantén, no optimices",
+      "wake": "Misma hora de despertar cada día",
+      "screens": "Pantallas apagadas en la última hora",
+      "caffeine": "Cafeína solo por la mañana",
+      "earlier": "Duerme 15–30 min antes en días de entrenamiento",
+      "water": "Bebe agua alrededor de los entrenos",
+      "reassess": "Reevalúa tras 2 semanas",
+      "restHr": "Si la FC sigue alta, añade un día de descanso completo",
+      "protectTz": "Protege la ventana de sueño ({tz})",
+      "windDown": "Estiramiento de 10 min antes de dormir",
+      "restAfternoon": "Una tarde completa de descanso"
+    }
+  },
+  "it": {
+    "eat": {
+      "vegan": [
+        "Colazione: avena + latte di soia + frutta",
+        "Pranzo: bowl di cereali + tofu",
+        "Cena: stufato di lenticchie + verdure"
+      ],
+      "ovo": [
+        "Colazione: latte di soia + pane + burro di arachidi",
+        "Pranzo: bowl di cereali + tofu",
+        "Cena: pasta integrale + verdure"
+      ],
+      "highprotein": [
+        "Colazione: uova + toast + yogurt",
+        "Pranzo: bowl di pesce + verdure",
+        "Cena: insalata di pollo + patata dolce"
+      ],
+      "lowcarb": [
+        "Colazione: avena + uovo + frutti di bosco",
+        "Pranzo: meno cereali + stufato di verdure",
+        "Cena: zuppa di tofu + verdure"
+      ],
+      "light": [
+        "Colazione: porridge + uovo",
+        "Pranzo: pesce al vapore + verdure",
+        "Cena: zuppa di noodle leggera"
+      ],
+      "balanced": [
+        "Colazione: toast + uova",
+        "Pranzo: riso + uovo + verdure",
+        "Cena: cereali + gamberi + verdure"
+      ],
+      "snack": "Prepara uno snack ad alto contenuto proteico per i giorni impegnati",
+      "headlineProtein": "Proteine a ogni pasto",
+      "headlineSugar": "Taglia prima lo zucchero liquido",
+      "headlinePlant": "Abbina proteine vegetali ogni giorno",
+      "headlineLight": "Cucina più leggero, cena prima",
+      "headlineVeg": "Metà piatto di verdure",
+      "headlineBudget": "budget",
+      "headlineSimple": "tienilo semplice"
+    },
+    "move": {
+      "easyWalk": "Caminata fácil 20–25 min",
+      "mobilityCore": "Movilidad ligera + core",
+      "optionalStroll": "Paseo fácil opcional",
+      "commute": "La caminata al trabajo cuenta (sin sesión extra)",
+      "extraWalk": "Añade una caminata extra de 15 min",
+      "sessions": "{n} sesiones esta semana",
+      "easierHeadline": "2–3 sesiones más fáciles",
+      "harderHeadline": "Sube el volumen un poco",
+      "hotelHeadline": "Semana hotel / peso corporal",
+      "deloadHeadline": "Solo movimiento fácil",
+      "deload1": "Camina 20–30 min la mayoría de días",
+      "deload2": "Movilidad 10 min"
+    },
+    "recover": {
+      "poorHeadline": "Arregla primero tu ventana de sueño",
+      "goodHeadline": "Protege el sueño que ya tienes",
+      "oneHabit": "Solo un hábito de recuperación",
+      "prioritize": "Prioriza el sueño",
+      "maintain": "Mantén, no optimices",
+      "wake": "Misma hora de despertar cada día",
+      "screens": "Pantallas apagadas en la última hora",
+      "caffeine": "Cafeína solo por la mañana",
+      "earlier": "Duerme 15–30 min antes en días de entrenamiento",
+      "water": "Bebe agua alrededor de los entrenos",
+      "reassess": "Reevalúa tras 2 semanas",
+      "restHr": "Si la FC sigue alta, añade un día de descanso completo",
+      "protectTz": "Protege la ventana de sueño ({tz})",
+      "windDown": "Estiramiento de 10 min antes de dormir",
+      "restAfternoon": "Una tarde completa de descanso"
+    }
+  },
+  "el": {
+    "eat": {
+      "vegan": [
+        "Πρωινό: βρώμη + σογιγάλα + φρούτο",
+        "Μεσημεριανό: μπολ δημητριακών + τόφου",
+        "Βραδινό: φακές + πράσινα"
+      ],
+      "ovo": [
+        "Πρωινό: σογιγάλα + ψωμί + φυστικοβούτυρο",
+        "Μεσημεριανό: μπολ δημητριακών + τόφου",
+        "Βραδινό: ζυμαρικά ολικής + λαχανικά"
+      ],
+      "highprotein": [
+        "Πρωινό: αυγά + τοστ + γιαούρτι",
+        "Μεσημεριανό: μπολ ψαριού + πράσινα",
+        "Βραδινό: σαλάτα κοτόπουλο + γλυκοπατάτα"
+      ],
+      "lowcarb": [
+        "Πρωινό: βρώμη + αυγό + μούρα",
+        "Μεσημεριανό: λιγότερα δημητριακά + λαχανικά",
+        "Βραδινό: σούπα τόφου + πράσινα"
+      ],
+      "light": [
+        "Πρωινό: χυλός + αυγό",
+        "Μεσημεριανό: στον ατμό ψάρι + λαχανικά",
+        "Βραδινό: ελαφριά σούπα νουντλς"
+      ],
+      "balanced": [
+        "Πρωινό: τοστ + αυγά",
+        "Μεσημεριανό: ρύζι + αυγό + πράσινα",
+        "Βραδινό: δημητριακά + γαρίδες + λαχανικά"
+      ],
+      "snack": "Ετοίμασε ένα σνακ υψηλής πρωτεΐνης για πολυάσχολες μέρες",
+      "headlineProtein": "Πρωτεΐνη σε κάθε γεύμα",
+      "headlineSugar": "Μείωσε πρώτα τη υγρή ζάχαρη",
+      "headlinePlant": "Συνδύασε φυτικές πρωτεΐνες καθημερινά",
+      "headlineLight": "Μαγείρεψε πιο ελαφριά, δείπνησε νωρίτερα",
+      "headlineVeg": "Μισό πιάτο λαχανικά",
+      "headlineBudget": "προϋπολογισμός",
+      "headlineSimple": "κράτα το απλό"
+    },
+    "move": {
+      "easyWalk": "Caminata fácil 20–25 min",
+      "mobilityCore": "Movilidad ligera + core",
+      "optionalStroll": "Paseo fácil opcional",
+      "commute": "La caminata al trabajo cuenta (sin sesión extra)",
+      "extraWalk": "Añade una caminata extra de 15 min",
+      "sessions": "{n} sesiones esta semana",
+      "easierHeadline": "2–3 sesiones más fáciles",
+      "harderHeadline": "Sube el volumen un poco",
+      "hotelHeadline": "Semana hotel / peso corporal",
+      "deloadHeadline": "Solo movimiento fácil",
+      "deload1": "Camina 20–30 min la mayoría de días",
+      "deload2": "Movilidad 10 min"
+    },
+    "recover": {
+      "poorHeadline": "Arregla primero tu ventana de sueño",
+      "goodHeadline": "Protege el sueño que ya tienes",
+      "oneHabit": "Solo un hábito de recuperación",
+      "prioritize": "Prioriza el sueño",
+      "maintain": "Mantén, no optimices",
+      "wake": "Misma hora de despertar cada día",
+      "screens": "Pantallas apagadas en la última hora",
+      "caffeine": "Cafeína solo por la mañana",
+      "earlier": "Duerme 15–30 min antes en días de entrenamiento",
+      "water": "Bebe agua alrededor de los entrenos",
+      "reassess": "Reevalúa tras 2 semanas",
+      "restHr": "Si la FC sigue alta, añade un día de descanso completo",
+      "protectTz": "Protege la ventana de sueño ({tz})",
+      "windDown": "Estiramiento de 10 min antes de dormir",
+      "restAfternoon": "Una tarde completa de descanso"
+    }
+  },
+  "ca": {
+    "eat": {
+      "vegan": [
+        "Esmorzar: civada + llet de soja + fruita",
+        "Dinar: bol de cereals + tofu",
+        "Sopar: estofat de llenties + verdures"
+      ],
+      "ovo": [
+        "Esmorzar: llet de soja + pa + mantega de cacauet",
+        "Dinar: bol de cereals + tofu",
+        "Sopar: pasta integral + verdures"
+      ],
+      "highprotein": [
+        "Esmorzar: ous + torrada + iogurt",
+        "Dinar: bol de peix + verdures",
+        "Sopar: amanida de pollastre + moniato"
+      ],
+      "lowcarb": [
+        "Esmorzar: civada + ou + baies",
+        "Dinar: menys cereals + estofat de verdures",
+        "Sopar: sopa de tofu + verdures"
+      ],
+      "light": [
+        "Esmorzar: farinetes + ou",
+        "Dinar: peix al vapor + verdures",
+        "Sopar: sopa de fideus lleugera"
+      ],
+      "balanced": [
+        "Esmorzar: torrada + ous",
+        "Dinar: arròs + ou + verdures",
+        "Sopar: cereals + gambes + verdures"
+      ],
+      "snack": "Prepara un snack ric en proteïna per a dies ocupats",
+      "headlineProtein": "Proteïna a cada àpat",
+      "headlineSugar": "Redueix primer el sucre líquid",
+      "headlinePlant": "Combina proteïnes vegetals cada dia",
+      "headlineLight": "Cuina més lleuger, sopa abans",
+      "headlineVeg": "Mig plat de verdures",
+      "headlineBudget": "pressupost",
+      "headlineSimple": "mantén-ho simple"
+    },
+    "move": {
+      "easyWalk": "Caminata fácil 20–25 min",
+      "mobilityCore": "Movilidad ligera + core",
+      "optionalStroll": "Paseo fácil opcional",
+      "commute": "La caminata al trabajo cuenta (sin sesión extra)",
+      "extraWalk": "Añade una caminata extra de 15 min",
+      "sessions": "{n} sesiones esta semana",
+      "easierHeadline": "2–3 sesiones más fáciles",
+      "harderHeadline": "Sube el volumen un poco",
+      "hotelHeadline": "Semana hotel / peso corporal",
+      "deloadHeadline": "Solo movimiento fácil",
+      "deload1": "Camina 20–30 min la mayoría de días",
+      "deload2": "Movilidad 10 min"
+    },
+    "recover": {
+      "poorHeadline": "Arregla primero tu ventana de sueño",
+      "goodHeadline": "Protege el sueño que ya tienes",
+      "oneHabit": "Solo un hábito de recuperación",
+      "prioritize": "Prioriza el sueño",
+      "maintain": "Mantén, no optimices",
+      "wake": "Misma hora de despertar cada día",
+      "screens": "Pantallas apagadas en la última hora",
+      "caffeine": "Cafeína solo por la mañana",
+      "earlier": "Duerme 15–30 min antes en días de entrenamiento",
+      "water": "Bebe agua alrededor de los entrenos",
+      "reassess": "Reevalúa tras 2 semanas",
+      "restHr": "Si la FC sigue alta, añade un día de descanso completo",
+      "protectTz": "Protege la ventana de sueño ({tz})",
+      "windDown": "Estiramiento de 10 min antes de dormir",
+      "restAfternoon": "Una tarde completa de descanso"
+    }
+  },
+  "sv": {
+    "eat": {
+      "vegan": [
+        "Frukost: havre + sojamjölk + frukt",
+        "Lunch: spannmålsskål + tofu",
+        "Middag: linssoppa + grönt"
+      ],
+      "ovo": [
+        "Frukost: sojamjölk + bröd + jordnötssmör",
+        "Lunch: spannmålsskål + tofu",
+        "Middag: fullkornspasta + grönsaker"
+      ],
+      "highprotein": [
+        "Frukost: ägg + toast + yoghurt",
+        "Lunch: fiskskål + grönt",
+        "Middag: kycklingsallad + sötpotatis"
+      ],
+      "lowcarb": [
+        "Frukost: havre + ägg + bär",
+        "Lunch: mindre spannmål + grönsaksgryta",
+        "Middag: tofusoppa + grönt"
+      ],
+      "light": [
+        "Frukost: gröt + ägg",
+        "Lunch: ångkokt fisk + grönsaker",
+        "Middag: lätt nuddelsoppa"
+      ],
+      "balanced": [
+        "Frukost: toast + ägg",
+        "Lunch: ris + ägg + grönt",
+        "Middag: spannmål + räkor + grönsaker"
+      ],
+      "snack": "Förbered ett proteinrikt mellanmål för hektiska dagar",
+      "headlineProtein": "Protein vid varje mål",
+      "headlineSugar": "Minska flytande socker först",
+      "headlinePlant": "Kombinera växtproteiner dagligen",
+      "headlineLight": "Laga lättare, ät middag tidigare",
+      "headlineVeg": "Halva tallriken grönsaker",
+      "headlineBudget": "budget",
+      "headlineSimple": "håll det enkelt"
+    },
+    "move": {
+      "easyWalk": "Lätt promenad 20–25 min",
+      "mobilityCore": "Lätt rörlighet + core",
+      "optionalStroll": "Valfri lätt promenad",
+      "commute": "Pendlarpromenad räknas (ingen extra pass)",
+      "extraWalk": "Lägg till en extra 15-min promenad",
+      "sessions": "{n} pass denna vecka",
+      "easierHeadline": "2–3 lättare pass",
+      "harderHeadline": "Öka volymen ett snäpp",
+      "hotelHeadline": "Hotell- / kroppsviktsvecka",
+      "deloadHeadline": "Bara lätt rörelse",
+      "deload1": "Gå 20–30 min de flesta dagar",
+      "deload2": "Rörlighet 10 min"
+    },
+    "recover": {
+      "poorHeadline": "Fixa sömnfönstret först",
+      "goodHeadline": "Skydda sömnen du redan har",
+      "oneHabit": "Bara en återhämtningsvana",
+      "prioritize": "Prioritera sömn",
+      "maintain": "Bibehåll, optimera inte",
+      "wake": "Samma vakentid varje dag",
+      "screens": "Skärmar av sista timmen",
+      "caffeine": "Koffein bara på morgonen",
+      "earlier": "Sov 15–30 min tidigare på träningsdagar",
+      "water": "Drick vatten runt passen",
+      "reassess": "Utvärdera efter 2 veckor",
+      "restHr": "Om pulsen förblir hög, lägg till en hel vilodag",
+      "protectTz": "Skydda sömnfönster ({tz})",
+      "windDown": "10 minuters stretch före sänggåendet",
+      "restAfternoon": "En hel viloeftermiddag"
+    }
+  },
+  "nb": {
+    "eat": {
+      "vegan": [
+        "Frukost: havre + sojamjölk + frukt",
+        "Lunch: spannmålsskål + tofu",
+        "Middag: linssoppa + grönt"
+      ],
+      "ovo": [
+        "Frukost: sojamjölk + bröd + jordnötssmör",
+        "Lunch: spannmålsskål + tofu",
+        "Middag: fullkornspasta + grönsaker"
+      ],
+      "highprotein": [
+        "Frukost: ägg + toast + yoghurt",
+        "Lunch: fiskskål + grönt",
+        "Middag: kycklingsallad + sötpotatis"
+      ],
+      "lowcarb": [
+        "Frukost: havre + ägg + bär",
+        "Lunch: mindre spannmål + grönsaksgryta",
+        "Middag: tofusoppa + grönt"
+      ],
+      "light": [
+        "Frukost: gröt + ägg",
+        "Lunch: ångkokt fisk + grönsaker",
+        "Middag: lätt nuddelsoppa"
+      ],
+      "balanced": [
+        "Frukost: toast + ägg",
+        "Lunch: ris + ägg + grönt",
+        "Middag: spannmål + räkor + grönsaker"
+      ],
+      "snack": "Förbered ett proteinrikt mellanmål för hektiska dagar",
+      "headlineProtein": "Protein vid varje mål",
+      "headlineSugar": "Minska flytande socker först",
+      "headlinePlant": "Kombinera växtproteiner dagligen",
+      "headlineLight": "Laga lättare, ät middag tidigare",
+      "headlineVeg": "Halva tallriken grönsaker",
+      "headlineBudget": "budget",
+      "headlineSimple": "håll det enkelt"
+    },
+    "move": {
+      "easyWalk": "Lätt promenad 20–25 min",
+      "mobilityCore": "Lätt rörlighet + core",
+      "optionalStroll": "Valfri lätt promenad",
+      "commute": "Pendlarpromenad räknas (ingen extra pass)",
+      "extraWalk": "Lägg till en extra 15-min promenad",
+      "sessions": "{n} pass denna vecka",
+      "easierHeadline": "2–3 lättare pass",
+      "harderHeadline": "Öka volymen ett snäpp",
+      "hotelHeadline": "Hotell- / kroppsviktsvecka",
+      "deloadHeadline": "Bara lätt rörelse",
+      "deload1": "Gå 20–30 min de flesta dagar",
+      "deload2": "Rörlighet 10 min"
+    },
+    "recover": {
+      "poorHeadline": "Fixa sömnfönstret först",
+      "goodHeadline": "Skydda sömnen du redan har",
+      "oneHabit": "Bara en återhämtningsvana",
+      "prioritize": "Prioritera sömn",
+      "maintain": "Bibehåll, optimera inte",
+      "wake": "Samma vakentid varje dag",
+      "screens": "Skärmar av sista timmen",
+      "caffeine": "Koffein bara på morgonen",
+      "earlier": "Sov 15–30 min tidigare på träningsdagar",
+      "water": "Drick vatten runt passen",
+      "reassess": "Utvärdera efter 2 veckor",
+      "restHr": "Om pulsen förblir hög, lägg till en hel vilodag",
+      "protectTz": "Skydda sömnfönster ({tz})",
+      "windDown": "10 minuters stretch före sänggåendet",
+      "restAfternoon": "En hel viloeftermiddag"
+    }
+  },
+  "da": {
+    "eat": {
+      "vegan": [
+        "Frukost: havre + sojamjölk + frukt",
+        "Lunch: spannmålsskål + tofu",
+        "Middag: linssoppa + grönt"
+      ],
+      "ovo": [
+        "Frukost: sojamjölk + bröd + jordnötssmör",
+        "Lunch: spannmålsskål + tofu",
+        "Middag: fullkornspasta + grönsaker"
+      ],
+      "highprotein": [
+        "Frukost: ägg + toast + yoghurt",
+        "Lunch: fiskskål + grönt",
+        "Middag: kycklingsallad + sötpotatis"
+      ],
+      "lowcarb": [
+        "Frukost: havre + ägg + bär",
+        "Lunch: mindre spannmål + grönsaksgryta",
+        "Middag: tofusoppa + grönt"
+      ],
+      "light": [
+        "Frukost: gröt + ägg",
+        "Lunch: ångkokt fisk + grönsaker",
+        "Middag: lätt nuddelsoppa"
+      ],
+      "balanced": [
+        "Frukost: toast + ägg",
+        "Lunch: ris + ägg + grönt",
+        "Middag: spannmål + räkor + grönsaker"
+      ],
+      "snack": "Förbered ett proteinrikt mellanmål för hektiska dagar",
+      "headlineProtein": "Protein vid varje mål",
+      "headlineSugar": "Minska flytande socker först",
+      "headlinePlant": "Kombinera växtproteiner dagligen",
+      "headlineLight": "Laga lättare, ät middag tidigare",
+      "headlineVeg": "Halva tallriken grönsaker",
+      "headlineBudget": "budget",
+      "headlineSimple": "håll det enkelt"
+    },
+    "move": {
+      "easyWalk": "Lätt promenad 20–25 min",
+      "mobilityCore": "Lätt rörlighet + core",
+      "optionalStroll": "Valfri lätt promenad",
+      "commute": "Pendlarpromenad räknas (ingen extra pass)",
+      "extraWalk": "Lägg till en extra 15-min promenad",
+      "sessions": "{n} pass denna vecka",
+      "easierHeadline": "2–3 lättare pass",
+      "harderHeadline": "Öka volymen ett snäpp",
+      "hotelHeadline": "Hotell- / kroppsviktsvecka",
+      "deloadHeadline": "Bara lätt rörelse",
+      "deload1": "Gå 20–30 min de flesta dagar",
+      "deload2": "Rörlighet 10 min"
+    },
+    "recover": {
+      "poorHeadline": "Fixa sömnfönstret först",
+      "goodHeadline": "Skydda sömnen du redan har",
+      "oneHabit": "Bara en återhämtningsvana",
+      "prioritize": "Prioritera sömn",
+      "maintain": "Bibehåll, optimera inte",
+      "wake": "Samma vakentid varje dag",
+      "screens": "Skärmar av sista timmen",
+      "caffeine": "Koffein bara på morgonen",
+      "earlier": "Sov 15–30 min tidigare på träningsdagar",
+      "water": "Drick vatten runt passen",
+      "reassess": "Utvärdera efter 2 veckor",
+      "restHr": "Om pulsen förblir hög, lägg till en hel vilodag",
+      "protectTz": "Skydda sömnfönster ({tz})",
+      "windDown": "10 minuters stretch före sänggåendet",
+      "restAfternoon": "En hel viloeftermiddag"
+    }
+  },
+  "fi": {
+    "eat": {
+      "vegan": [
+        "Frukost: havre + sojamjölk + frukt",
+        "Lunch: spannmålsskål + tofu",
+        "Middag: linssoppa + grönt"
+      ],
+      "ovo": [
+        "Frukost: sojamjölk + bröd + jordnötssmör",
+        "Lunch: spannmålsskål + tofu",
+        "Middag: fullkornspasta + grönsaker"
+      ],
+      "highprotein": [
+        "Frukost: ägg + toast + yoghurt",
+        "Lunch: fiskskål + grönt",
+        "Middag: kycklingsallad + sötpotatis"
+      ],
+      "lowcarb": [
+        "Frukost: havre + ägg + bär",
+        "Lunch: mindre spannmål + grönsaksgryta",
+        "Middag: tofusoppa + grönt"
+      ],
+      "light": [
+        "Frukost: gröt + ägg",
+        "Lunch: ångkokt fisk + grönsaker",
+        "Middag: lätt nuddelsoppa"
+      ],
+      "balanced": [
+        "Frukost: toast + ägg",
+        "Lunch: ris + ägg + grönt",
+        "Middag: spannmål + räkor + grönsaker"
+      ],
+      "snack": "Förbered ett proteinrikt mellanmål för hektiska dagar",
+      "headlineProtein": "Protein vid varje mål",
+      "headlineSugar": "Minska flytande socker först",
+      "headlinePlant": "Kombinera växtproteiner dagligen",
+      "headlineLight": "Laga lättare, ät middag tidigare",
+      "headlineVeg": "Halva tallriken grönsaker",
+      "headlineBudget": "budget",
+      "headlineSimple": "håll det enkelt"
+    },
+    "move": {
+      "easyWalk": "Lätt promenad 20–25 min",
+      "mobilityCore": "Lätt rörlighet + core",
+      "optionalStroll": "Valfri lätt promenad",
+      "commute": "Pendlarpromenad räknas (ingen extra pass)",
+      "extraWalk": "Lägg till en extra 15-min promenad",
+      "sessions": "{n} pass denna vecka",
+      "easierHeadline": "2–3 lättare pass",
+      "harderHeadline": "Öka volymen ett snäpp",
+      "hotelHeadline": "Hotell- / kroppsviktsvecka",
+      "deloadHeadline": "Bara lätt rörelse",
+      "deload1": "Gå 20–30 min de flesta dagar",
+      "deload2": "Rörlighet 10 min"
+    },
+    "recover": {
+      "poorHeadline": "Fixa sömnfönstret först",
+      "goodHeadline": "Skydda sömnen du redan har",
+      "oneHabit": "Bara en återhämtningsvana",
+      "prioritize": "Prioritera sömn",
+      "maintain": "Bibehåll, optimera inte",
+      "wake": "Samma vakentid varje dag",
+      "screens": "Skärmar av sista timmen",
+      "caffeine": "Koffein bara på morgonen",
+      "earlier": "Sov 15–30 min tidigare på träningsdagar",
+      "water": "Drick vatten runt passen",
+      "reassess": "Utvärdera efter 2 veckor",
+      "restHr": "Om pulsen förblir hög, lägg till en hel vilodag",
+      "protectTz": "Skydda sömnfönster ({tz})",
+      "windDown": "10 minuters stretch före sänggåendet",
+      "restAfternoon": "En hel viloeftermiddag"
+    }
+  },
+  "is": {
+    "eat": {
+      "vegan": [
+        "Frukost: havre + sojamjölk + frukt",
+        "Lunch: spannmålsskål + tofu",
+        "Middag: linssoppa + grönt"
+      ],
+      "ovo": [
+        "Frukost: sojamjölk + bröd + jordnötssmör",
+        "Lunch: spannmålsskål + tofu",
+        "Middag: fullkornspasta + grönsaker"
+      ],
+      "highprotein": [
+        "Frukost: ägg + toast + yoghurt",
+        "Lunch: fiskskål + grönt",
+        "Middag: kycklingsallad + sötpotatis"
+      ],
+      "lowcarb": [
+        "Frukost: havre + ägg + bär",
+        "Lunch: mindre spannmål + grönsaksgryta",
+        "Middag: tofusoppa + grönt"
+      ],
+      "light": [
+        "Frukost: gröt + ägg",
+        "Lunch: ångkokt fisk + grönsaker",
+        "Middag: lätt nuddelsoppa"
+      ],
+      "balanced": [
+        "Frukost: toast + ägg",
+        "Lunch: ris + ägg + grönt",
+        "Middag: spannmål + räkor + grönsaker"
+      ],
+      "snack": "Förbered ett proteinrikt mellanmål för hektiska dagar",
+      "headlineProtein": "Protein vid varje mål",
+      "headlineSugar": "Minska flytande socker först",
+      "headlinePlant": "Kombinera växtproteiner dagligen",
+      "headlineLight": "Laga lättare, ät middag tidigare",
+      "headlineVeg": "Halva tallriken grönsaker",
+      "headlineBudget": "budget",
+      "headlineSimple": "håll det enkelt"
+    },
+    "move": {
+      "easyWalk": "Lätt promenad 20–25 min",
+      "mobilityCore": "Lätt rörlighet + core",
+      "optionalStroll": "Valfri lätt promenad",
+      "commute": "Pendlarpromenad räknas (ingen extra pass)",
+      "extraWalk": "Lägg till en extra 15-min promenad",
+      "sessions": "{n} pass denna vecka",
+      "easierHeadline": "2–3 lättare pass",
+      "harderHeadline": "Öka volymen ett snäpp",
+      "hotelHeadline": "Hotell- / kroppsviktsvecka",
+      "deloadHeadline": "Bara lätt rörelse",
+      "deload1": "Gå 20–30 min de flesta dagar",
+      "deload2": "Rörlighet 10 min"
+    },
+    "recover": {
+      "poorHeadline": "Fixa sömnfönstret först",
+      "goodHeadline": "Skydda sömnen du redan har",
+      "oneHabit": "Bara en återhämtningsvana",
+      "prioritize": "Prioritera sömn",
+      "maintain": "Bibehåll, optimera inte",
+      "wake": "Samma vakentid varje dag",
+      "screens": "Skärmar av sista timmen",
+      "caffeine": "Koffein bara på morgonen",
+      "earlier": "Sov 15–30 min tidigare på träningsdagar",
+      "water": "Drick vatten runt passen",
+      "reassess": "Utvärdera efter 2 veckor",
+      "restHr": "Om pulsen förblir hög, lägg till en hel vilodag",
+      "protectTz": "Skydda sömnfönster ({tz})",
+      "windDown": "10 minuters stretch före sänggåendet",
+      "restAfternoon": "En hel viloeftermiddag"
+    }
+  }
+}

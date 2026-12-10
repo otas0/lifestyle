@@ -2,17 +2,25 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "衡养 — 饮食运动个性化建议",
+  title: "Diet & training recommendations",
   description:
-    "回答几个问题，获得贴合你目标的饮食、训练与恢复建议。纯前端本地生成，大陆网络可访问。",
-  applicationName: "衡养",
+    "Answer a few questions and get a clear plan for food, training, and recovery. Runs locally in your browser.",
+  applicationName: "Week Plan",
+  manifest: "/manifest.webmanifest",
+  appleWebApp: {
+    capable: true,
+    title: "Week Plan",
+    statusBarStyle: "default",
+  },
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
-  themeColor: "#f3f0e8",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#fafafa" },
+    { media: "(prefers-color-scheme: dark)", color: "#111111" },
+  ],
 };
 
 export default function RootLayout({
@@ -21,7 +29,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="zh-CN">
+    <html lang="en" data-theme="light" data-type="normal" data-motion="ok">
       <body className="antialiased">{children}</body>
     </html>
   );

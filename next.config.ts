@@ -1,13 +1,21 @@
 import type { NextConfig } from "next";
 
+/** Project-site Pages needs a basePath like `/repo-name`; leave empty for local / custom domain root. */
+const basePath = process.env.BASE_PATH?.replace(/\/$/, "") || "";
+
 const nextConfig: NextConfig = {
-  // 静态导出，便于部署到阿里云 OSS / 腾讯云 COS / 任意国内 CDN
   output: "export",
   images: {
     unoptimized: true,
   },
-  // 避免依赖被墙的遥测
   poweredByHeader: false,
+  trailingSlash: true,
+  ...(basePath
+    ? {
+        basePath,
+        assetPrefix: basePath,
+      }
+    : {}),
 };
 
 export default nextConfig;

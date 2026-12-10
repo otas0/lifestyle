@@ -7,6 +7,7 @@ interface Props {
   progress: number;
   onBack?: () => void;
   showBack?: boolean;
+  backLabel?: string;
 }
 
 export function ProgressHeader({
@@ -14,48 +15,35 @@ export function ProgressHeader({
   progress,
   onBack,
   showBack = true,
+  backLabel = "Back",
 }: Props) {
   return (
-    <header className="relative z-20 shrink-0 px-4 pt-3">
-      <div className="mb-3 h-1 overflow-hidden rounded-full bg-black/6">
+    <header className="app-pad relative z-20 shrink-0 pt-4 md:pt-5">
+      <div className="mb-4 h-px overflow-hidden bg-line">
         <motion.div
-          className="h-full rounded-full bg-sage"
+          className="h-full bg-ink"
           initial={false}
-          animate={{ width: `${Math.max(4, progress * 100)}%` }}
-          transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
+          animate={{ width: `${Math.max(2, progress * 100)}%` }}
+          transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
         />
       </div>
-      <div className="flex items-center justify-between">
+      <div className="grid grid-cols-[minmax(4.5rem,1fr)_auto_minmax(4.5rem,1fr)] items-center">
         {showBack ? (
           <button
             type="button"
             onClick={onBack}
-            aria-label="返回"
-            className="flex h-10 w-10 items-center justify-center rounded-full bg-black/[0.04] text-ink transition hover:bg-black/[0.07]"
+            aria-label={backLabel}
+            className="justify-self-start text-[13px] font-medium tracking-wide text-ink"
           >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-              <path
-                d="M15 18l-6-6 6-6"
-                stroke="currentColor"
-                strokeWidth="2.2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
+            {backLabel}
           </button>
         ) : (
-          <span className="h-10 w-10" />
+          <span />
         )}
-        <h1 className="text-[17px] font-bold tracking-tight text-ink">
+        <h1 className="text-center text-[13px] font-medium tracking-wide text-ink">
           {title}
         </h1>
-        <span className="flex h-10 w-10 items-center justify-center rounded-full bg-black/[0.04] text-muted">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-            <circle cx="5" cy="12" r="1.6" />
-            <circle cx="12" cy="12" r="1.6" />
-            <circle cx="19" cy="12" r="1.6" />
-          </svg>
-        </span>
+        <span aria-hidden />
       </div>
     </header>
   );

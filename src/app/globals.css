@@ -1,27 +1,51 @@
 @import "tailwindcss";
 
-:root {
-  --paper: #f3f0e8;
-  --ink: #1c241c;
-  --muted: #6d7468;
-  --sage: #4f7356;
-  --sage-soft: rgba(79, 115, 86, 0.12);
-  --background: var(--paper);
+:root,
+html[data-theme="light"] {
+  --bg: #fafafa;
+  --canvas: #f0f0f0;
+  --surface: #ececec;
+  --ink: #111111;
+  --muted: #8a8a8a;
+  --line: rgba(17, 17, 17, 0.12);
+  --accent: #111111;
+  --accent-soft: rgba(17, 17, 17, 0.06);
+  --background: var(--bg);
   --foreground: var(--ink);
-  --font-display: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC",
-    "Songti TC", Georgia, serif;
-  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
-    "Noto Sans CJK SC", "Source Han Sans SC", system-ui, -apple-system, sans-serif;
+  --font-sans: "Helvetica Neue", Helvetica, Arial, "Hiragino Sans",
+    "Hiragino Kaku Gothic ProN", "Noto Sans", "PingFang SC", "Hiragino Sans GB",
+    sans-serif;
+  --type-scale: 1;
+}
+
+html[data-theme="dark"] {
+  --bg: #111111;
+  --canvas: #1a1a1a;
+  --surface: #222222;
+  --ink: #f2f2f2;
+  --muted: #8a8a8a;
+  --line: rgba(242, 242, 242, 0.14);
+  --accent: #f2f2f2;
+  --accent-soft: rgba(242, 242, 242, 0.08);
+  --background: var(--bg);
+  --foreground: var(--ink);
+}
+
+html[data-type="large"] {
+  --type-scale: 1.12;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-paper: #f3f0e8;
-  --color-ink: #1c241c;
-  --color-muted: #6d7468;
-  --color-sage: #4f7356;
-  --color-sage-soft: rgba(79, 115, 86, 0.12);
+  --color-bg: var(--bg);
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-line: var(--line);
   --font-sans: var(--font-sans);
 }
 
@@ -35,15 +59,80 @@ body {
   height: 100%;
 }
 
+html[data-motion="reduce"] *,
+html[data-motion="reduce"] *::before,
+html[data-motion="reduce"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
 body {
   margin: 0;
-  background:
-    radial-gradient(ellipse 90% 60% at 50% -20%, #e7ebe0, transparent 60%),
-    linear-gradient(180deg, #ebe7de 0%, #e2ddd3 100%);
+  background: var(--bg);
   color: var(--foreground);
   font-family: var(--font-sans);
+  font-size: calc(16px * var(--type-scale));
+  letter-spacing: -0.01em;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+}
+
+/* Full-bleed on phone; same continuous column on larger screens — no floating phone frame. */
+.app-shell {
+  width: 100%;
+  max-width: 40rem; /* 640px */
+  min-height: 100dvh;
+  height: 100dvh;
+  margin-inline: auto;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+
+.app-pad {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .app-shell {
+    max-width: 42rem; /* 672px */
+  }
+
+  .app-pad {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .app-shell {
+    max-width: 44rem; /* 704px */
+  }
+
+  .app-pad {
+    padding-left: 2.25rem;
+    padding-right: 2.25rem;
+  }
+}
+
+.app-modal {
+  width: 100%;
+  max-width: 40rem;
+}
+
+@media (min-width: 768px) {
+  .app-modal {
+    max-width: 42rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .app-modal {
+    max-width: 44rem;
+  }
 }
 
 button {
@@ -54,24 +143,29 @@ button {
 }
 
 ::selection {
-  background: rgba(79, 115, 86, 0.22);
-}
-
-.font-display {
-  font-family: var(--font-display);
+  background: color-mix(in srgb, var(--ink) 12%, transparent);
 }
 
 .bg-ink {
   background-color: var(--ink);
 }
-.bg-paper {
-  background-color: var(--paper);
+.bg-bg {
+  background-color: var(--bg);
 }
-.bg-sage {
-  background-color: var(--sage);
+.bg-canvas {
+  background-color: var(--canvas);
 }
-.bg-sage-soft {
-  background-color: var(--sage-soft);
+.bg-surface {
+  background-color: var(--surface);
+}
+.bg-accent {
+  background-color: var(--accent);
+}
+.bg-accent-soft {
+  background-color: var(--accent-soft);
+}
+.bg-line {
+  background-color: var(--line);
 }
 .text-ink {
   color: var(--ink);
@@ -79,31 +173,38 @@ button {
 .text-muted {
   color: var(--muted);
 }
-.text-sage {
-  color: var(--sage);
+.text-accent {
+  color: var(--accent);
 }
-.text-ink\/80 {
-  color: color-mix(in srgb, var(--ink) 80%, transparent);
+.border-line {
+  border-color: var(--line);
 }
-.text-ink\/88 {
-  color: color-mix(in srgb, var(--ink) 88%, transparent);
+.bg-black\/5 {
+  background-color: color-mix(in srgb, var(--ink) 5%, transparent);
 }
-.bg-ink\/3 {
-  background-color: color-mix(in srgb, var(--ink) 3%, transparent);
+.bg-black\/10 {
+  background-color: color-mix(in srgb, var(--ink) 10%, transparent);
 }
-.bg-ink\/20 {
-  background-color: color-mix(in srgb, var(--ink) 20%, transparent);
+.border-black\/10 {
+  border-color: color-mix(in srgb, var(--ink) 10%, transparent);
 }
-.bg-ink\/25 {
-  background-color: color-mix(in srgb, var(--ink) 25%, transparent);
+.border-black\/15 {
+  border-color: color-mix(in srgb, var(--ink) 15%, transparent);
 }
-.border-ink {
-  border-color: var(--ink);
-}
-.from-paper {
-  --tw-gradient-from: var(--paper);
+.from-bg {
+  --tw-gradient-from: var(--bg);
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to, transparent);
 }
-.via-paper\/95 {
-  --tw-gradient-via: color-mix(in srgb, var(--paper) 95%, transparent);
+.via-bg\/95 {
+  --tw-gradient-via: color-mix(in srgb, var(--bg) 95%, transparent);
+}
+
+@media print {
+  body {
+    background: white !important;
+  }
+  .absolute.inset-x-0.bottom-0,
+  header {
+    display: none !important;
+  }
 }
