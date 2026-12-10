@@ -92,12 +92,9 @@ export function printPlan(plan: Recommendation) {
   return true;
 }
 
-export function openNearbyMarkets(hint?: string) {
-  const place = hint?.trim();
-  if (place) {
-    const q = encodeURIComponent(`${place} grocery OR supermarket OR market`);
-    window.open(`https://www.google.com/maps/search/?api=1&query=${q}`, "_blank");
-    return;
-  }
-  window.open("https://www.google.com/maps/search/grocery+OR+supermarket+near+me", "_blank");
+export function openNearbyMarkets() {
+  window.open(
+    "https://www.google.com/maps/search/?api=1&query=market",
+    "_blank",
+  );
 }

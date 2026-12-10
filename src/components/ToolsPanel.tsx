@@ -459,15 +459,7 @@ export function ToolsPanel({
               // eslint-disable-next-line @next/next/no-img-element
               <img src={qr} alt="QR" className="mx-auto h-40 w-40 border border-black/10" />
             )}
-            <Action
-              onClick={() =>
-                openNearbyMarkets(
-                  answers.city || answers.timezone.split("/").pop()?.replace(/_/g, " "),
-                )
-              }
-            >
-              {dict.nearby}
-            </Action>
+            <Action onClick={() => openNearbyMarkets()}>{dict.nearby}</Action>
           </section>
 
           {!coachView && (
