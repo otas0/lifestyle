@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { asset } from "@/lib/asset";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -6,7 +7,7 @@ export const metadata: Metadata = {
   description:
     "Answer a few questions and get a clear plan for food, training, and recovery. Runs locally in your browser.",
   applicationName: "Week Plan",
-  manifest: "/manifest.webmanifest",
+  manifest: asset("/manifest.webmanifest"),
   appleWebApp: {
     capable: true,
     title: "Week Plan",

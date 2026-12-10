@@ -1,9 +1,10 @@
-const CACHE = "plan-v1";
-const ASSETS = ["/", "/manifest.webmanifest", "/welcome-hero.jpg"];
+const CACHE = "plan-v2";
 
 self.addEventListener("install", (event) => {
+  const base = self.registration.scope.replace(/\/$/, "");
+  const assets = [`${base}/`, `${base}/manifest.webmanifest`, `${base}/welcome-hero.jpg`];
   event.waitUntil(
-    caches.open(CACHE).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting()),
+    caches.open(CACHE).then((cache) => cache.addAll(assets)).then(() => self.skipWaiting()),
   );
 });
 

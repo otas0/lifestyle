@@ -15,6 +15,7 @@ import {
   stepTitles,
   vegOptions,
 } from "@/lib/questions";
+import { asset } from "@/lib/asset";
 import { detectLocale, t } from "@/lib/i18n";
 import { buildRecommendation } from "@/lib/recommendations";
 import { parseShareHash } from "@/lib/share";
@@ -128,7 +129,7 @@ export function QuizApp() {
     };
     window.addEventListener("beforeinstallprompt", onBip as EventListener);
     if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("/sw.js").catch(() => undefined);
+      navigator.serviceWorker.register(asset("/sw.js")).catch(() => undefined);
     }
     return () => window.removeEventListener("beforeinstallprompt", onBip as EventListener);
   }, []);
@@ -499,7 +500,7 @@ function Welcome({
       <div className="shrink-0 overflow-hidden">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/welcome-hero.jpg"
+          src={asset("/welcome-hero.jpg")}
           alt=""
           className="block aspect-[3/2] w-full object-cover object-center grayscale"
         />
