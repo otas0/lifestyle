@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f3f0e8;
+  --ink: #1c241c;
+  --muted: #6d7468;
+  --sage: #4f7356;
+  --sage-soft: rgba(79, 115, 86, 0.12);
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --font-display: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC",
+    "Songti TC", Georgia, serif;
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+    "Noto Sans CJK SC", "Source Han Sans SC", system-ui, -apple-system, sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-paper: #f3f0e8;
+  --color-ink: #1c241c;
+  --color-muted: #6d7468;
+  --color-sage: #4f7356;
+  --color-sage-soft: rgba(79, 115, 86, 0.12);
+  --font-sans: var(--font-sans);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse 90% 60% at 50% -20%, #e7ebe0, transparent 60%),
+    linear-gradient(180deg, #ebe7de 0%, #e2ddd3 100%);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font: inherit;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+::selection {
+  background: rgba(79, 115, 86, 0.22);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.bg-ink {
+  background-color: var(--ink);
+}
+.bg-paper {
+  background-color: var(--paper);
+}
+.bg-sage {
+  background-color: var(--sage);
+}
+.bg-sage-soft {
+  background-color: var(--sage-soft);
+}
+.text-ink {
+  color: var(--ink);
+}
+.text-muted {
+  color: var(--muted);
+}
+.text-sage {
+  color: var(--sage);
+}
+.text-ink\/80 {
+  color: color-mix(in srgb, var(--ink) 80%, transparent);
+}
+.text-ink\/88 {
+  color: color-mix(in srgb, var(--ink) 88%, transparent);
+}
+.bg-ink\/3 {
+  background-color: color-mix(in srgb, var(--ink) 3%, transparent);
+}
+.bg-ink\/20 {
+  background-color: color-mix(in srgb, var(--ink) 20%, transparent);
+}
+.bg-ink\/25 {
+  background-color: color-mix(in srgb, var(--ink) 25%, transparent);
+}
+.border-ink {
+  border-color: var(--ink);
+}
+.from-paper {
+  --tw-gradient-from: var(--paper);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to, transparent);
+}
+.via-paper\/95 {
+  --tw-gradient-via: color-mix(in srgb, var(--paper) 95%, transparent);
+}
